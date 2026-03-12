@@ -14,13 +14,14 @@ Gradioを使用した、ブラウザ上で簡単に利用できるヴィジュ�
 1. 必要なライブラリをインストールします。
    ```bash
    pip install gradio
+   ```
 2. プログラムを実行します。
-
-```Bash
-python main.py
-```
+   ```Bash
+   python main.py
+   ```
 3. 表示されたURLにアクセスし、モードを選択してテキストと鍵を入力してください。
 
 ## 使用技術
 - Python 3.x
+
 - Gradio (Web Interface)
